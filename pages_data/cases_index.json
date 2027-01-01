@@ -1,5 +1,17 @@
 [
   {
+    "id": "hk-2027-01-02",
+    "market": "hk",
+    "date": "2027-01-02",
+    "title": "[HK] 2027-01-02 Daily Case",
+    "path": "cases/hk/2027-01-02.md",
+    "summary_line": "> [HK] 共分析 4 只股票 | 🟢买入:1 🟡观望:1 🟠减仓:1 🔴卖出:1",
+    "status": "success",
+    "success_symbols": 4,
+    "total_symbols": 4,
+    "updated_at": "2027-01-01T17:39:50+00:00"
+  },
+  {
     "id": "cn-2027-01-02",
     "market": "cn",
     "date": "2027-01-02",
