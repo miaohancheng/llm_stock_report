@@ -1,5 +1,17 @@
 [
   {
+    "id": "us-2027-01-02",
+    "market": "us",
+    "date": "2027-01-02",
+    "title": "[US] 2027-01-02 Daily Case",
+    "path": "cases/us/2027-01-02.md",
+    "summary_line": "> [US] 共分析 3 只股票 | 🟢买入:1 🟡观望:1 🟠减仓:0 🔴卖出:1",
+    "status": "success",
+    "success_symbols": 3,
+    "total_symbols": 3,
+    "updated_at": "2027-01-02T03:36:56+00:00"
+  },
+  {
     "id": "hk-2027-01-02",
     "market": "hk",
     "date": "2027-01-02",
